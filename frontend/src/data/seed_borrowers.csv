@@ -1,0 +1,301 @@
+borrower_id,branch,upazila,district,crop,loan_amount,outstanding_balance,installment_amount,next_due_date,repayment_status,field_officer
+SYN-0001,Kanaighat Branch,Kanaighat,Sylhet,Vegetables,15000,10700,420,2026-07-01,Overdue_1_30,FO-K-2
+SYN-0002,Kanaighat Branch,Kanaighat,Sylhet,Aman rice,115000,53100,3180,2026-07-03,Overdue_1_30,FO-K-2
+SYN-0003,Kanaighat Branch,Kanaighat,Sylhet,Boro rice,100000,47000,2160,2026-07-08,Overdue_1_30,FO-K-1
+SYN-0004,Kanaighat Branch,Kanaighat,Sylhet,Boro rice,40000,20800,980,2026-06-28,Overdue_1_30,FO-K-2
+SYN-0005,Kanaighat Branch,Kanaighat,Sylhet,Vegetables,75000,22800,2190,2026-06-29,Current,FO-K-2
+SYN-0006,Kanaighat Branch,Kanaighat,Sylhet,Aman rice,75000,66100,2020,2026-06-21,Overdue_1_30,FO-K-1
+SYN-0007,Kanaighat Branch,Kanaighat,Sylhet,Vegetables,15000,8400,410,2026-06-25,Current,FO-K-1
+SYN-0008,Kanaighat Branch,Kanaighat,Sylhet,Aus rice,80000,49900,1980,2026-06-24,Current,FO-K-1
+SYN-0009,Kanaighat Branch,Kanaighat,Sylhet,Boro rice,70000,31200,1880,2026-07-08,Current,FO-K-2
+SYN-0010,Kanaighat Branch,Kanaighat,Sylhet,Boro rice,15000,11500,430,2026-07-11,Current,FO-K-1
+SYN-0011,Kanaighat Branch,Kanaighat,Sylhet,Boro rice,95000,79400,2300,2026-07-02,Overdue_1_30,FO-K-1
+SYN-0012,Gowainghat Branch,Gowainghat,Sylhet,Aus rice,60000,51400,1510,2026-07-11,Overdue_1_30,FO-G-1
+SYN-0013,Gowainghat Branch,Gowainghat,Sylhet,Aus rice,45000,16200,930,2026-07-08,Current,FO-G-1
+SYN-0014,Gowainghat Branch,Gowainghat,Sylhet,Aus rice,70000,37700,2070,2026-06-28,Overdue_30+,FO-G-1
+SYN-0015,Gowainghat Branch,Gowainghat,Sylhet,Vegetables,50000,23000,1480,2026-07-06,Current,FO-G-2
+SYN-0016,Gowainghat Branch,Gowainghat,Sylhet,Aman rice,15000,6700,380,2026-06-24,Current,FO-G-2
+SYN-0017,Gowainghat Branch,Gowainghat,Sylhet,Aman rice,70000,44600,2010,2026-07-01,Current,FO-G-1
+SYN-0018,Gowainghat Branch,Gowainghat,Sylhet,Boro rice,120000,80800,2710,2026-06-22,Current,FO-G-2
+SYN-0019,Gowainghat Branch,Gowainghat,Sylhet,Aman rice,115000,64300,2800,2026-07-09,Current,FO-G-2
+SYN-0020,Gowainghat Branch,Gowainghat,Sylhet,Boro rice,55000,39400,1620,2026-07-06,Current,FO-G-1
+SYN-0021,Gowainghat Branch,Gowainghat,Sylhet,Jute,15000,9600,390,2026-07-07,Current,FO-G-1
+SYN-0022,Gowainghat Branch,Gowainghat,Sylhet,Boro rice,105000,78200,2890,2026-06-28,Overdue_30+,FO-G-1
+SYN-0023,Companiganj Branch,Companiganj,Sylhet,Vegetables,95000,55100,2330,2026-06-28,Current,FO-C-2
+SYN-0024,Companiganj Branch,Companiganj,Sylhet,Boro rice,115000,100200,2980,2026-07-05,Current,FO-C-2
+SYN-0025,Companiganj Branch,Companiganj,Sylhet,Vegetables,45000,24600,1230,2026-07-04,Overdue_1_30,FO-C-2
+SYN-0026,Companiganj Branch,Companiganj,Sylhet,Jute,65000,31000,1440,2026-06-27,Overdue_1_30,FO-C-2
+SYN-0027,Companiganj Branch,Companiganj,Sylhet,Vegetables,55000,34500,1440,2026-06-20,Current,FO-C-2
+SYN-0028,Companiganj Branch,Companiganj,Sylhet,Boro rice,120000,80500,3010,2026-07-03,Current,FO-C-2
+SYN-0029,Companiganj Branch,Companiganj,Sylhet,Aus rice,90000,74000,2260,2026-07-06,Current,FO-C-2
+SYN-0030,Companiganj Branch,Companiganj,Sylhet,Boro rice,115000,57800,2920,2026-06-21,Current,FO-C-2
+SYN-0031,Companiganj Branch,Companiganj,Sylhet,Boro rice,15000,12300,340,2026-07-11,Current,FO-C-2
+SYN-0032,Companiganj Branch,Companiganj,Sylhet,Boro rice,90000,43200,1830,2026-07-11,Overdue_1_30,FO-C-1
+SYN-0033,Companiganj Branch,Companiganj,Sylhet,Boro rice,85000,57400,2310,2026-07-03,Current,FO-C-1
+SYN-0034,Jaintapur Branch,Jaintapur,Sylhet,Aman rice,15000,7000,400,2026-07-01,Overdue_1_30,FO-J-2
+SYN-0035,Jaintapur Branch,Jaintapur,Sylhet,Boro rice,65000,25700,1310,2026-07-08,Current,FO-J-1
+SYN-0036,Jaintapur Branch,Jaintapur,Sylhet,Boro rice,15000,5000,370,2026-06-27,Current,FO-J-2
+SYN-0037,Jaintapur Branch,Jaintapur,Sylhet,Boro rice,120000,53500,2440,2026-07-01,Overdue_1_30,FO-J-2
+SYN-0038,Jaintapur Branch,Jaintapur,Sylhet,Aman rice,45000,36800,1100,2026-06-29,Overdue_1_30,FO-J-2
+SYN-0039,Jaintapur Branch,Jaintapur,Sylhet,Aman rice,45000,22400,1050,2026-06-23,Current,FO-J-2
+SYN-0040,Jaintapur Branch,Jaintapur,Sylhet,Aus rice,20000,17100,500,2026-06-21,Current,FO-J-2
+SYN-0041,Jaintapur Branch,Jaintapur,Sylhet,Boro rice,20000,9400,590,2026-06-21,Current,FO-J-2
+SYN-0042,Jaintapur Branch,Jaintapur,Sylhet,Boro rice,95000,83100,2810,2026-07-09,Current,FO-J-1
+SYN-0043,Jaintapur Branch,Jaintapur,Sylhet,Aman rice,60000,33900,1610,2026-07-06,Current,FO-J-1
+SYN-0044,Jaintapur Branch,Jaintapur,Sylhet,Aus rice,90000,38800,2540,2026-07-01,Overdue_1_30,FO-J-2
+SYN-0045,Zakiganj Branch,Zakiganj,Sylhet,Jute,85000,70300,1810,2026-06-25,Current,FO-Z-1
+SYN-0046,Zakiganj Branch,Zakiganj,Sylhet,Aman rice,15000,7800,410,2026-06-29,Current,FO-Z-2
+SYN-0047,Zakiganj Branch,Zakiganj,Sylhet,Aman rice,35000,14400,870,2026-07-08,Current,FO-Z-2
+SYN-0048,Zakiganj Branch,Zakiganj,Sylhet,Aman rice,120000,48100,3490,2026-07-08,Current,FO-Z-2
+SYN-0049,Zakiganj Branch,Zakiganj,Sylhet,Aman rice,15000,9000,450,2026-06-20,Current,FO-Z-1
+SYN-0050,Zakiganj Branch,Zakiganj,Sylhet,Boro rice,45000,25300,930,2026-07-08,Current,FO-Z-2
+SYN-0051,Zakiganj Branch,Zakiganj,Sylhet,Boro rice,120000,49900,2870,2026-07-02,Current,FO-Z-2
+SYN-0052,Zakiganj Branch,Zakiganj,Sylhet,Aman rice,110000,64600,2890,2026-06-29,Current,FO-Z-2
+SYN-0053,Zakiganj Branch,Zakiganj,Sylhet,Aus rice,115000,57600,3190,2026-06-29,Current,FO-Z-1
+SYN-0054,Zakiganj Branch,Zakiganj,Sylhet,Boro rice,115000,99100,2420,2026-07-09,Current,FO-Z-1
+SYN-0055,Zakiganj Branch,Zakiganj,Sylhet,Boro rice,80000,63100,2070,2026-07-02,Current,FO-Z-1
+SYN-0056,Sylhet Sadar Branch,Sylhet Sadar,Sylhet,Aman rice,110000,93000,2620,2026-06-23,Current,FO-SS-2
+SYN-0057,Sylhet Sadar Branch,Sylhet Sadar,Sylhet,Aman rice,45000,39600,970,2026-07-08,Current,FO-SS-2
+SYN-0058,Sylhet Sadar Branch,Sylhet Sadar,Sylhet,Jute,35000,18500,850,2026-06-26,Current,FO-SS-2
+SYN-0059,Sylhet Sadar Branch,Sylhet Sadar,Sylhet,Vegetables,65000,28000,1940,2026-07-09,Overdue_30+,FO-SS-2
+SYN-0060,Sylhet Sadar Branch,Sylhet Sadar,Sylhet,Aman rice,100000,30500,2220,2026-06-30,Current,FO-SS-1
+SYN-0061,Sylhet Sadar Branch,Sylhet Sadar,Sylhet,Boro rice,25000,15500,580,2026-07-01,Current,FO-SS-2
+SYN-0062,Sylhet Sadar Branch,Sylhet Sadar,Sylhet,Aman rice,70000,58200,2030,2026-06-25,Current,FO-SS-1
+SYN-0063,Sylhet Sadar Branch,Sylhet Sadar,Sylhet,Aman rice,70000,52200,2000,2026-06-30,Overdue_1_30,FO-SS-1
+SYN-0064,Sylhet Sadar Branch,Sylhet Sadar,Sylhet,Boro rice,35000,25800,730,2026-07-06,Current,FO-SS-1
+SYN-0065,Sylhet Sadar Branch,Sylhet Sadar,Sylhet,Aman rice,115000,54800,2590,2026-07-09,Current,FO-SS-1
+SYN-0066,Sylhet Sadar Branch,Sylhet Sadar,Sylhet,Aman rice,95000,80200,2140,2026-06-25,Current,FO-SS-1
+SYN-0067,Fenchuganj Branch,Fenchuganj,Sylhet,Boro rice,30000,12200,800,2026-06-20,Current,FO-F-2
+SYN-0068,Fenchuganj Branch,Fenchuganj,Sylhet,Boro rice,85000,35100,2000,2026-06-24,Overdue_30+,FO-F-2
+SYN-0069,Fenchuganj Branch,Fenchuganj,Sylhet,Vegetables,30000,12800,730,2026-06-30,Current,FO-F-2
+SYN-0070,Fenchuganj Branch,Fenchuganj,Sylhet,Boro rice,120000,56700,3520,2026-06-24,Current,FO-F-2
+SYN-0071,Fenchuganj Branch,Fenchuganj,Sylhet,Aus rice,120000,93700,3390,2026-07-05,Current,FO-F-1
+SYN-0072,Fenchuganj Branch,Fenchuganj,Sylhet,Boro rice,90000,60800,1860,2026-07-08,Overdue_1_30,FO-F-2
+SYN-0073,Fenchuganj Branch,Fenchuganj,Sylhet,Boro rice,20000,7600,560,2026-06-27,Current,FO-F-2
+SYN-0074,Fenchuganj Branch,Fenchuganj,Sylhet,Boro rice,40000,13800,1110,2026-07-07,Current,FO-F-2
+SYN-0075,Fenchuganj Branch,Fenchuganj,Sylhet,Aus rice,40000,24000,950,2026-07-04,Overdue_1_30,FO-F-1
+SYN-0076,Fenchuganj Branch,Fenchuganj,Sylhet,Boro rice,30000,22700,760,2026-07-04,Overdue_30+,FO-F-2
+SYN-0077,Fenchuganj Branch,Fenchuganj,Sylhet,Aman rice,90000,71000,2560,2026-06-29,Current,FO-F-2
+SYN-0078,Sulla Branch,Sulla,Sunamganj,Boro rice,40000,16300,830,2026-07-09,Current,FO-S-2
+SYN-0079,Sulla Branch,Sulla,Sunamganj,Boro rice,100000,38400,2590,2026-06-30,Current,FO-S-2
+SYN-0080,Sulla Branch,Sulla,Sunamganj,Aman rice,30000,20500,730,2026-06-26,Current,FO-S-2
+SYN-0081,Sulla Branch,Sulla,Sunamganj,Boro rice,45000,37200,1020,2026-07-09,Current,FO-S-2
+SYN-0082,Sulla Branch,Sulla,Sunamganj,Boro rice,95000,44600,2710,2026-07-10,Current,FO-S-1
+SYN-0083,Sulla Branch,Sulla,Sunamganj,Boro rice,110000,41600,2550,2026-06-29,Current,FO-S-2
+SYN-0084,Sulla Branch,Sulla,Sunamganj,Aman rice,20000,17400,500,2026-07-05,Current,FO-S-1
+SYN-0085,Sulla Branch,Sulla,Sunamganj,Aman rice,75000,65000,1910,2026-07-03,Current,FO-S-2
+SYN-0086,Sulla Branch,Sulla,Sunamganj,Boro rice,75000,57600,1920,2026-07-03,Current,FO-S-2
+SYN-0087,Sulla Branch,Sulla,Sunamganj,Jute,70000,41200,1900,2026-07-10,Current,FO-S-1
+SYN-0088,Sulla Branch,Sulla,Sunamganj,Aman rice,110000,44700,2680,2026-06-23,Current,FO-S-1
+SYN-0089,Sulla Branch,Sulla,Sunamganj,Vegetables,90000,79300,2060,2026-07-05,Overdue_1_30,FO-S-1
+SYN-0090,Sulla Branch,Sulla,Sunamganj,Boro rice,95000,40500,2500,2026-07-05,Current,FO-S-1
+SYN-0091,Sulla Branch,Sulla,Sunamganj,Boro rice,90000,52800,2460,2026-07-04,Current,FO-S-2
+SYN-0092,Chhatak Branch,Chhatak,Sunamganj,Boro rice,105000,70400,2980,2026-07-09,Overdue_1_30,FO-C-1
+SYN-0093,Chhatak Branch,Chhatak,Sunamganj,Boro rice,95000,46200,2230,2026-06-29,Overdue_30+,FO-C-2
+SYN-0094,Chhatak Branch,Chhatak,Sunamganj,Boro rice,115000,68900,2970,2026-07-08,Current,FO-C-2
+SYN-0095,Chhatak Branch,Chhatak,Sunamganj,Jute,20000,8500,460,2026-06-24,Current,FO-C-1
+SYN-0096,Chhatak Branch,Chhatak,Sunamganj,Boro rice,35000,28600,840,2026-06-30,Current,FO-C-2
+SYN-0097,Chhatak Branch,Chhatak,Sunamganj,Boro rice,85000,49200,2070,2026-06-24,Current,FO-C-1
+SYN-0098,Chhatak Branch,Chhatak,Sunamganj,Boro rice,50000,42200,1100,2026-06-22,Current,FO-C-1
+SYN-0099,Chhatak Branch,Chhatak,Sunamganj,Vegetables,25000,9400,540,2026-07-11,Current,FO-C-1
+SYN-0100,Chhatak Branch,Chhatak,Sunamganj,Boro rice,115000,90600,3440,2026-07-03,Overdue_1_30,FO-C-2
+SYN-0101,Chhatak Branch,Chhatak,Sunamganj,Boro rice,60000,22000,1450,2026-06-28,Overdue_30+,FO-C-2
+SYN-0102,Chhatak Branch,Chhatak,Sunamganj,Boro rice,20000,7400,550,2026-07-10,Overdue_1_30,FO-C-1
+SYN-0103,Chhatak Branch,Chhatak,Sunamganj,Aman rice,15000,11200,330,2026-06-29,Current,FO-C-1
+SYN-0104,Chhatak Branch,Chhatak,Sunamganj,Boro rice,85000,45000,2220,2026-06-28,Current,FO-C-1
+SYN-0105,Chhatak Branch,Chhatak,Sunamganj,Vegetables,115000,62200,2500,2026-07-08,Current,FO-C-2
+SYN-0106,Bishwambarpur Branch,Bishwambarpur,Sunamganj,Aman rice,85000,44800,1850,2026-06-22,Current,FO-B-2
+SYN-0107,Bishwambarpur Branch,Bishwambarpur,Sunamganj,Aman rice,70000,58200,1790,2026-06-20,Current,FO-B-2
+SYN-0108,Bishwambarpur Branch,Bishwambarpur,Sunamganj,Boro rice,45000,14800,1030,2026-06-30,Overdue_30+,FO-B-1
+SYN-0109,Bishwambarpur Branch,Bishwambarpur,Sunamganj,Boro rice,90000,62200,2470,2026-06-24,Current,FO-B-2
+SYN-0110,Bishwambarpur Branch,Bishwambarpur,Sunamganj,Jute,75000,31100,1620,2026-06-25,Current,FO-B-2
+SYN-0111,Bishwambarpur Branch,Bishwambarpur,Sunamganj,Boro rice,100000,48000,2790,2026-07-08,Current,FO-B-1
+SYN-0112,Bishwambarpur Branch,Bishwambarpur,Sunamganj,Boro rice,20000,12600,600,2026-06-29,Current,FO-B-2
+SYN-0113,Bishwambarpur Branch,Bishwambarpur,Sunamganj,Vegetables,115000,95400,2710,2026-07-04,Current,FO-B-1
+SYN-0114,Bishwambarpur Branch,Bishwambarpur,Sunamganj,Boro rice,50000,43600,1470,2026-07-06,Current,FO-B-2
+SYN-0115,Bishwambarpur Branch,Bishwambarpur,Sunamganj,Boro rice,40000,14300,1030,2026-07-05,Current,FO-B-1
+SYN-0116,Bishwambarpur Branch,Bishwambarpur,Sunamganj,Jute,60000,20800,1270,2026-06-23,Current,FO-B-1
+SYN-0117,Bishwambarpur Branch,Bishwambarpur,Sunamganj,Boro rice,40000,28200,1070,2026-06-25,Current,FO-B-2
+SYN-0118,Bishwambarpur Branch,Bishwambarpur,Sunamganj,Aus rice,80000,70000,2080,2026-07-02,Overdue_30+,FO-B-1
+SYN-0119,Bishwambarpur Branch,Bishwambarpur,Sunamganj,Aman rice,15000,4600,340,2026-07-10,Overdue_1_30,FO-B-1
+SYN-0120,Tahirpur Branch,Tahirpur,Sunamganj,Boro rice,25000,13800,570,2026-07-05,Current,FO-T-1
+SYN-0121,Tahirpur Branch,Tahirpur,Sunamganj,Boro rice,15000,10700,350,2026-06-30,Current,FO-T-2
+SYN-0122,Tahirpur Branch,Tahirpur,Sunamganj,Jute,35000,12900,1030,2026-06-27,Current,FO-T-1
+SYN-0123,Tahirpur Branch,Tahirpur,Sunamganj,Boro rice,65000,26800,1890,2026-07-04,Overdue_30+,FO-T-2
+SYN-0124,Tahirpur Branch,Tahirpur,Sunamganj,Aus rice,50000,22500,1420,2026-07-07,Current,FO-T-2
+SYN-0125,Tahirpur Branch,Tahirpur,Sunamganj,Boro rice,35000,18600,940,2026-06-23,Current,FO-T-1
+SYN-0126,Tahirpur Branch,Tahirpur,Sunamganj,Boro rice,115000,55900,2790,2026-06-26,Current,FO-T-2
+SYN-0127,Tahirpur Branch,Tahirpur,Sunamganj,Boro rice,75000,45700,1700,2026-07-04,Current,FO-T-2
+SYN-0128,Tahirpur Branch,Tahirpur,Sunamganj,Boro rice,20000,17400,560,2026-06-25,Current,FO-T-2
+SYN-0129,Tahirpur Branch,Tahirpur,Sunamganj,Boro rice,35000,13700,880,2026-06-23,Current,FO-T-2
+SYN-0130,Tahirpur Branch,Tahirpur,Sunamganj,Jute,35000,29200,900,2026-07-11,Current,FO-T-2
+SYN-0131,Tahirpur Branch,Tahirpur,Sunamganj,Jute,80000,66300,1880,2026-07-01,Overdue_1_30,FO-T-1
+SYN-0132,Tahirpur Branch,Tahirpur,Sunamganj,Boro rice,120000,43200,2950,2026-07-06,Current,FO-T-2
+SYN-0133,Tahirpur Branch,Tahirpur,Sunamganj,Boro rice,55000,18700,1210,2026-07-04,Current,FO-T-1
+SYN-0134,Dowarabazar Branch,Dowarabazar,Sunamganj,Boro rice,70000,34900,1540,2026-06-24,Current,FO-D-1
+SYN-0135,Dowarabazar Branch,Dowarabazar,Sunamganj,Vegetables,90000,76200,2540,2026-07-07,Current,FO-D-2
+SYN-0136,Dowarabazar Branch,Dowarabazar,Sunamganj,Boro rice,95000,30500,2640,2026-07-01,Current,FO-D-1
+SYN-0137,Dowarabazar Branch,Dowarabazar,Sunamganj,Aus rice,115000,97300,3140,2026-07-05,Overdue_30+,FO-D-2
+SYN-0138,Dowarabazar Branch,Dowarabazar,Sunamganj,Boro rice,35000,20400,1000,2026-07-07,Overdue_30+,FO-D-2
+SYN-0139,Dowarabazar Branch,Dowarabazar,Sunamganj,Jute,25000,12400,510,2026-07-06,Overdue_30+,FO-D-2
+SYN-0140,Dowarabazar Branch,Dowarabazar,Sunamganj,Aman rice,55000,44100,1510,2026-07-02,Overdue_1_30,FO-D-2
+SYN-0141,Dowarabazar Branch,Dowarabazar,Sunamganj,Boro rice,35000,24800,950,2026-06-22,Current,FO-D-2
+SYN-0142,Dowarabazar Branch,Dowarabazar,Sunamganj,Aman rice,90000,64400,1960,2026-07-04,Overdue_30+,FO-D-2
+SYN-0143,Dowarabazar Branch,Dowarabazar,Sunamganj,Aman rice,60000,36200,1490,2026-06-30,Overdue_1_30,FO-D-2
+SYN-0144,Dowarabazar Branch,Dowarabazar,Sunamganj,Vegetables,15000,8600,300,2026-07-03,Current,FO-D-1
+SYN-0145,Dowarabazar Branch,Dowarabazar,Sunamganj,Aman rice,100000,42300,2930,2026-07-01,Current,FO-D-2
+SYN-0146,Dowarabazar Branch,Dowarabazar,Sunamganj,Jute,35000,30300,790,2026-07-05,Current,FO-D-2
+SYN-0147,Dowarabazar Branch,Dowarabazar,Sunamganj,Aman rice,70000,57300,1710,2026-07-09,Current,FO-D-1
+SYN-0148,Derai Branch,Derai,Sunamganj,Boro rice,85000,66000,2380,2026-07-02,Current,FO-D-1
+SYN-0149,Derai Branch,Derai,Sunamganj,Boro rice,35000,25800,950,2026-06-22,Current,FO-D-2
+SYN-0150,Derai Branch,Derai,Sunamganj,Boro rice,85000,50300,2230,2026-07-04,Overdue_1_30,FO-D-1
+SYN-0151,Derai Branch,Derai,Sunamganj,Jute,50000,18000,1410,2026-07-06,Current,FO-D-1
+SYN-0152,Derai Branch,Derai,Sunamganj,Jute,20000,8400,590,2026-07-02,Current,FO-D-2
+SYN-0153,Derai Branch,Derai,Sunamganj,Jute,120000,72300,2860,2026-06-24,Current,FO-D-2
+SYN-0154,Derai Branch,Derai,Sunamganj,Boro rice,35000,22000,880,2026-06-27,Current,FO-D-1
+SYN-0155,Derai Branch,Derai,Sunamganj,Aman rice,75000,29500,1750,2026-06-20,Current,FO-D-1
+SYN-0156,Derai Branch,Derai,Sunamganj,Vegetables,90000,42200,2090,2026-07-08,Current,FO-D-2
+SYN-0157,Derai Branch,Derai,Sunamganj,Boro rice,45000,38100,1150,2026-06-28,Overdue_30+,FO-D-2
+SYN-0158,Derai Branch,Derai,Sunamganj,Boro rice,60000,39300,1410,2026-06-26,Current,FO-D-2
+SYN-0159,Derai Branch,Derai,Sunamganj,Boro rice,25000,9500,640,2026-07-02,Current,FO-D-2
+SYN-0160,Derai Branch,Derai,Sunamganj,Boro rice,65000,45900,1340,2026-06-20,Current,FO-D-2
+SYN-0161,Derai Branch,Derai,Sunamganj,Boro rice,115000,99700,2960,2026-07-04,Current,FO-D-1
+SYN-0162,Dharmapasha Branch,Dharmapasha,Sunamganj,Boro rice,25000,11900,740,2026-06-27,Overdue_30+,FO-D-1
+SYN-0163,Dharmapasha Branch,Dharmapasha,Sunamganj,Boro rice,40000,34000,1160,2026-07-01,Current,FO-D-1
+SYN-0164,Dharmapasha Branch,Dharmapasha,Sunamganj,Jute,40000,24600,1110,2026-06-27,Overdue_1_30,FO-D-1
+SYN-0165,Dharmapasha Branch,Dharmapasha,Sunamganj,Aman rice,110000,50700,3220,2026-07-01,Current,FO-D-2
+SYN-0166,Dharmapasha Branch,Dharmapasha,Sunamganj,Vegetables,15000,8300,410,2026-07-11,Current,FO-D-2
+SYN-0167,Dharmapasha Branch,Dharmapasha,Sunamganj,Aman rice,70000,58000,1950,2026-06-30,Current,FO-D-1
+SYN-0168,Dharmapasha Branch,Dharmapasha,Sunamganj,Boro rice,35000,11700,910,2026-06-29,Current,FO-D-2
+SYN-0169,Dharmapasha Branch,Dharmapasha,Sunamganj,Boro rice,65000,37100,1370,2026-07-01,Current,FO-D-2
+SYN-0170,Dharmapasha Branch,Dharmapasha,Sunamganj,Vegetables,80000,49500,2240,2026-06-24,Current,FO-D-2
+SYN-0171,Dharmapasha Branch,Dharmapasha,Sunamganj,Aus rice,105000,73900,3150,2026-06-25,Current,FO-D-1
+SYN-0172,Dharmapasha Branch,Dharmapasha,Sunamganj,Aman rice,45000,14700,1110,2026-07-06,Current,FO-D-1
+SYN-0173,Dharmapasha Branch,Dharmapasha,Sunamganj,Aman rice,40000,18100,1180,2026-06-25,Current,FO-D-1
+SYN-0174,Dharmapasha Branch,Dharmapasha,Sunamganj,Aus rice,25000,11000,570,2026-07-10,Current,FO-D-2
+SYN-0175,Dharmapasha Branch,Dharmapasha,Sunamganj,Aman rice,115000,68400,2910,2026-06-22,Current,FO-D-2
+SYN-0176,Sunamganj Sadar Branch,Sunamganj Sadar,Sunamganj,Boro rice,85000,69900,2050,2026-06-30,Current,FO-SS-1
+SYN-0177,Sunamganj Sadar Branch,Sunamganj Sadar,Sunamganj,Boro rice,65000,23900,1740,2026-06-27,Current,FO-SS-1
+SYN-0178,Sunamganj Sadar Branch,Sunamganj Sadar,Sunamganj,Jute,90000,71500,2260,2026-06-26,Current,FO-SS-2
+SYN-0179,Sunamganj Sadar Branch,Sunamganj Sadar,Sunamganj,Aman rice,75000,62400,1860,2026-07-05,Current,FO-SS-1
+SYN-0180,Sunamganj Sadar Branch,Sunamganj Sadar,Sunamganj,Aman rice,105000,63600,2970,2026-07-06,Current,FO-SS-1
+SYN-0181,Sunamganj Sadar Branch,Sunamganj Sadar,Sunamganj,Aman rice,15000,11300,370,2026-06-28,Current,FO-SS-2
+SYN-0182,Sunamganj Sadar Branch,Sunamganj Sadar,Sunamganj,Vegetables,75000,29600,1860,2026-06-30,Current,FO-SS-2
+SYN-0183,Sunamganj Sadar Branch,Sunamganj Sadar,Sunamganj,Vegetables,45000,21600,1300,2026-06-28,Overdue_1_30,FO-SS-1
+SYN-0184,Sunamganj Sadar Branch,Sunamganj Sadar,Sunamganj,Boro rice,115000,49700,3100,2026-07-11,Current,FO-SS-1
+SYN-0185,Sunamganj Sadar Branch,Sunamganj Sadar,Sunamganj,Boro rice,30000,22000,650,2026-06-25,Current,FO-SS-1
+SYN-0186,Sunamganj Sadar Branch,Sunamganj Sadar,Sunamganj,Boro rice,60000,53800,1440,2026-06-29,Current,FO-SS-2
+SYN-0187,Sunamganj Sadar Branch,Sunamganj Sadar,Sunamganj,Jute,40000,25000,840,2026-06-25,Current,FO-SS-1
+SYN-0188,Sunamganj Sadar Branch,Sunamganj Sadar,Sunamganj,Aman rice,120000,105900,2660,2026-06-22,Current,FO-SS-1
+SYN-0189,Sunamganj Sadar Branch,Sunamganj Sadar,Sunamganj,Jute,100000,57100,2320,2026-07-07,Current,FO-SS-2
+SYN-0190,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Maize,70000,51700,1700,2026-07-01,Current,FO-MS-1
+SYN-0191,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Maize,120000,49700,2570,2026-07-03,Current,FO-MS-1
+SYN-0192,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Aman rice,20000,11600,470,2026-07-09,Current,FO-MS-1
+SYN-0193,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Aman rice,15000,5500,430,2026-07-11,Current,FO-MS-1
+SYN-0194,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Maize,90000,29600,2340,2026-07-04,Current,FO-MS-1
+SYN-0195,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Aman rice,35000,30200,790,2026-07-10,Current,FO-MS-1
+SYN-0196,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Aman rice,100000,30400,2090,2026-06-28,Current,FO-MS-2
+SYN-0197,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Aman rice,100000,35600,2520,2026-07-10,Current,FO-MS-1
+SYN-0198,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Maize,65000,28500,1940,2026-07-06,Current,FO-MS-2
+SYN-0199,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Aman rice,90000,78200,2530,2026-06-27,Overdue_1_30,FO-MS-2
+SYN-0200,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Maize,60000,34200,1340,2026-07-06,Current,FO-MS-2
+SYN-0201,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Maize,85000,74700,2020,2026-07-01,Current,FO-MS-1
+SYN-0202,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Aman rice,85000,58300,2550,2026-07-01,Current,FO-MS-1
+SYN-0203,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Vegetables,60000,46100,1660,2026-06-20,Current,FO-MS-1
+SYN-0204,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Vegetables,80000,63500,2390,2026-06-30,Current,FO-MS-1
+SYN-0205,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Maize,90000,80600,1820,2026-07-06,Current,FO-MS-1
+SYN-0206,Mymensingh Sadar Branch,Mymensingh Sadar,Mymensingh,Jute,80000,71600,2120,2026-06-26,Current,FO-MS-1
+SYN-0207,Muktagachha Branch,Muktagachha,Mymensingh,Maize,60000,41100,1450,2026-06-25,Current,FO-M-2
+SYN-0208,Muktagachha Branch,Muktagachha,Mymensingh,Jute,75000,26500,1760,2026-07-02,Overdue_1_30,FO-M-2
+SYN-0209,Muktagachha Branch,Muktagachha,Mymensingh,Vegetables,55000,17600,1330,2026-06-21,Current,FO-M-1
+SYN-0210,Muktagachha Branch,Muktagachha,Mymensingh,Aman rice,120000,75900,3470,2026-07-04,Current,FO-M-2
+SYN-0211,Muktagachha Branch,Muktagachha,Mymensingh,Maize,35000,22000,920,2026-07-10,Overdue_1_30,FO-M-1
+SYN-0212,Muktagachha Branch,Muktagachha,Mymensingh,Jute,35000,15900,860,2026-07-07,Current,FO-M-1
+SYN-0213,Muktagachha Branch,Muktagachha,Mymensingh,Aman rice,110000,67800,2310,2026-06-29,Current,FO-M-2
+SYN-0214,Muktagachha Branch,Muktagachha,Mymensingh,Maize,35000,28200,910,2026-07-03,Current,FO-M-1
+SYN-0215,Muktagachha Branch,Muktagachha,Mymensingh,Jute,95000,47700,2500,2026-06-20,Overdue_1_30,FO-M-1
+SYN-0216,Muktagachha Branch,Muktagachha,Mymensingh,Maize,15000,8700,310,2026-06-27,Overdue_30+,FO-M-1
+SYN-0217,Muktagachha Branch,Muktagachha,Mymensingh,Aman rice,25000,10700,710,2026-07-06,Current,FO-M-1
+SYN-0218,Muktagachha Branch,Muktagachha,Mymensingh,Jute,45000,13800,1180,2026-07-09,Overdue_1_30,FO-M-2
+SYN-0219,Muktagachha Branch,Muktagachha,Mymensingh,Maize,20000,9100,550,2026-07-08,Current,FO-M-2
+SYN-0220,Muktagachha Branch,Muktagachha,Mymensingh,Aman rice,15000,12100,420,2026-06-25,Overdue_30+,FO-M-1
+SYN-0221,Muktagachha Branch,Muktagachha,Mymensingh,Vegetables,100000,70700,2710,2026-06-28,Current,FO-M-2
+SYN-0222,Muktagachha Branch,Muktagachha,Mymensingh,Vegetables,95000,32800,2080,2026-06-30,Current,FO-M-2
+SYN-0223,Muktagachha Branch,Muktagachha,Mymensingh,Aman rice,115000,69900,2670,2026-07-10,Current,FO-M-1
+SYN-0224,Phulpur Branch,Phulpur,Mymensingh,Maize,40000,18800,1030,2026-06-24,Current,FO-P-2
+SYN-0225,Phulpur Branch,Phulpur,Mymensingh,Aman rice,45000,18900,1300,2026-07-06,Current,FO-P-2
+SYN-0226,Phulpur Branch,Phulpur,Mymensingh,Jute,65000,27600,1870,2026-06-25,Current,FO-P-1
+SYN-0227,Phulpur Branch,Phulpur,Mymensingh,Jute,115000,55400,2700,2026-06-23,Current,FO-P-2
+SYN-0228,Phulpur Branch,Phulpur,Mymensingh,Aman rice,95000,68000,2100,2026-07-07,Current,FO-P-1
+SYN-0229,Phulpur Branch,Phulpur,Mymensingh,Aman rice,60000,51500,1460,2026-06-30,Current,FO-P-2
+SYN-0230,Phulpur Branch,Phulpur,Mymensingh,Maize,95000,49100,2100,2026-07-11,Overdue_1_30,FO-P-2
+SYN-0231,Phulpur Branch,Phulpur,Mymensingh,Aman rice,40000,21600,1180,2026-06-26,Current,FO-P-1
+SYN-0232,Phulpur Branch,Phulpur,Mymensingh,Maize,120000,89700,3490,2026-06-20,Current,FO-P-2
+SYN-0233,Phulpur Branch,Phulpur,Mymensingh,Maize,70000,48600,1930,2026-06-21,Current,FO-P-2
+SYN-0234,Phulpur Branch,Phulpur,Mymensingh,Jute,75000,62400,1930,2026-06-24,Current,FO-P-1
+SYN-0235,Phulpur Branch,Phulpur,Mymensingh,Aman rice,120000,96400,3380,2026-07-05,Overdue_1_30,FO-P-2
+SYN-0236,Phulpur Branch,Phulpur,Mymensingh,Jute,100000,66100,2480,2026-07-08,Current,FO-P-1
+SYN-0237,Phulpur Branch,Phulpur,Mymensingh,Vegetables,100000,74100,2130,2026-07-05,Current,FO-P-1
+SYN-0238,Phulpur Branch,Phulpur,Mymensingh,Aman rice,50000,33800,1420,2026-07-01,Current,FO-P-2
+SYN-0239,Phulpur Branch,Phulpur,Mymensingh,Aman rice,95000,78100,2650,2026-07-11,Current,FO-P-2
+SYN-0240,Phulpur Branch,Phulpur,Mymensingh,Maize,85000,72600,1760,2026-06-24,Current,FO-P-1
+SYN-0241,Kurigram Sadar Branch,Kurigram Sadar,Kurigram,Maize,15000,8000,420,2026-07-07,Current,FO-KS-2
+SYN-0242,Kurigram Sadar Branch,Kurigram Sadar,Kurigram,Aman rice,120000,60100,3400,2026-07-11,Current,FO-KS-1
+SYN-0243,Kurigram Sadar Branch,Kurigram Sadar,Kurigram,Vegetables,100000,31000,2860,2026-06-20,Current,FO-KS-1
+SYN-0244,Kurigram Sadar Branch,Kurigram Sadar,Kurigram,Jute,45000,34500,950,2026-06-21,Current,FO-KS-1
+SYN-0245,Kurigram Sadar Branch,Kurigram Sadar,Kurigram,Aman rice,35000,10800,770,2026-07-04,Current,FO-KS-1
+SYN-0246,Kurigram Sadar Branch,Kurigram Sadar,Kurigram,Aman rice,30000,22700,600,2026-07-04,Current,FO-KS-1
+SYN-0247,Kurigram Sadar Branch,Kurigram Sadar,Kurigram,Maize,95000,37600,2640,2026-07-06,Current,FO-KS-1
+SYN-0248,Kurigram Sadar Branch,Kurigram Sadar,Kurigram,Vegetables,95000,49300,2480,2026-06-25,Current,FO-KS-1
+SYN-0249,Kurigram Sadar Branch,Kurigram Sadar,Kurigram,Aman rice,65000,49300,1340,2026-06-20,Current,FO-KS-1
+SYN-0250,Kurigram Sadar Branch,Kurigram Sadar,Kurigram,Aman rice,95000,41800,2590,2026-07-02,Overdue_1_30,FO-KS-1
+SYN-0251,Kurigram Sadar Branch,Kurigram Sadar,Kurigram,Vegetables,55000,38300,1560,2026-07-02,Current,FO-KS-1
+SYN-0252,Kurigram Sadar Branch,Kurigram Sadar,Kurigram,Jute,85000,73900,2000,2026-07-01,Overdue_30+,FO-KS-2
+SYN-0253,Kurigram Sadar Branch,Kurigram Sadar,Kurigram,Aman rice,35000,26300,950,2026-06-22,Overdue_30+,FO-KS-2
+SYN-0254,Kurigram Sadar Branch,Kurigram Sadar,Kurigram,Aman rice,40000,12700,1090,2026-07-10,Current,FO-KS-1
+SYN-0255,Kurigram Sadar Branch,Kurigram Sadar,Kurigram,Vegetables,85000,35700,1790,2026-07-11,Current,FO-KS-2
+SYN-0256,Ulipur Branch,Ulipur,Kurigram,Jute,35000,14000,1000,2026-06-29,Current,FO-U-2
+SYN-0257,Ulipur Branch,Ulipur,Kurigram,Aman rice,105000,81300,2840,2026-07-02,Current,FO-U-2
+SYN-0258,Ulipur Branch,Ulipur,Kurigram,Jute,45000,37500,1280,2026-07-03,Current,FO-U-2
+SYN-0259,Ulipur Branch,Ulipur,Kurigram,Aman rice,40000,35200,900,2026-06-30,Current,FO-U-1
+SYN-0260,Ulipur Branch,Ulipur,Kurigram,Maize,100000,35300,2950,2026-07-07,Overdue_1_30,FO-U-2
+SYN-0261,Ulipur Branch,Ulipur,Kurigram,Aman rice,45000,25200,1010,2026-07-05,Current,FO-U-1
+SYN-0262,Ulipur Branch,Ulipur,Kurigram,Maize,105000,37300,3110,2026-06-21,Overdue_30+,FO-U-1
+SYN-0263,Ulipur Branch,Ulipur,Kurigram,Jute,55000,45900,1520,2026-06-27,Current,FO-U-2
+SYN-0264,Ulipur Branch,Ulipur,Kurigram,Aman rice,50000,33200,1420,2026-07-05,Overdue_1_30,FO-U-1
+SYN-0265,Ulipur Branch,Ulipur,Kurigram,Jute,20000,10500,480,2026-06-22,Overdue_1_30,FO-U-2
+SYN-0266,Ulipur Branch,Ulipur,Kurigram,Maize,85000,31300,2430,2026-07-03,Current,FO-U-2
+SYN-0267,Ulipur Branch,Ulipur,Kurigram,Aman rice,85000,65800,2460,2026-07-01,Current,FO-U-1
+SYN-0268,Ulipur Branch,Ulipur,Kurigram,Aman rice,60000,26200,1780,2026-07-09,Current,FO-U-1
+SYN-0269,Ulipur Branch,Ulipur,Kurigram,Vegetables,50000,35800,1050,2026-06-25,Overdue_1_30,FO-U-1
+SYN-0270,Ulipur Branch,Ulipur,Kurigram,Aman rice,80000,62400,2010,2026-07-11,Current,FO-U-1
+SYN-0271,Chilmari Branch,Chilmari,Kurigram,Maize,20000,17200,400,2026-06-30,Current,FO-C-2
+SYN-0272,Chilmari Branch,Chilmari,Kurigram,Aman rice,85000,64100,2350,2026-06-30,Current,FO-C-1
+SYN-0273,Chilmari Branch,Chilmari,Kurigram,Jute,30000,9700,880,2026-06-22,Current,FO-C-1
+SYN-0274,Chilmari Branch,Chilmari,Kurigram,Vegetables,50000,41000,1280,2026-07-01,Current,FO-C-1
+SYN-0275,Chilmari Branch,Chilmari,Kurigram,Jute,55000,22000,1360,2026-06-30,Overdue_1_30,FO-C-1
+SYN-0276,Chilmari Branch,Chilmari,Kurigram,Maize,45000,34500,1350,2026-07-05,Current,FO-C-2
+SYN-0277,Chilmari Branch,Chilmari,Kurigram,Maize,25000,16000,570,2026-07-03,Overdue_1_30,FO-C-1
+SYN-0278,Chilmari Branch,Chilmari,Kurigram,Maize,80000,46500,1720,2026-07-04,Current,FO-C-2
+SYN-0279,Chilmari Branch,Chilmari,Kurigram,Aman rice,35000,15300,940,2026-07-09,Current,FO-C-2
+SYN-0280,Chilmari Branch,Chilmari,Kurigram,Vegetables,75000,60000,2060,2026-07-02,Overdue_1_30,FO-C-1
+SYN-0281,Chilmari Branch,Chilmari,Kurigram,Vegetables,70000,59000,1440,2026-07-03,Current,FO-C-2
+SYN-0282,Chilmari Branch,Chilmari,Kurigram,Jute,30000,21300,900,2026-07-10,Current,FO-C-2
+SYN-0283,Chilmari Branch,Chilmari,Kurigram,Maize,75000,30000,2010,2026-06-22,Current,FO-C-2
+SYN-0284,Chilmari Branch,Chilmari,Kurigram,Maize,115000,81700,3270,2026-07-11,Current,FO-C-1
+SYN-0285,Chilmari Branch,Chilmari,Kurigram,Maize,105000,59300,2260,2026-06-28,Current,FO-C-2
+SYN-0286,Rowmari Branch,Rowmari,Kurigram,Aman rice,40000,12700,830,2026-07-05,Current,FO-R-2
+SYN-0287,Rowmari Branch,Rowmari,Kurigram,Maize,25000,21500,640,2026-07-07,Current,FO-R-2
+SYN-0288,Rowmari Branch,Rowmari,Kurigram,Maize,65000,39000,1880,2026-07-05,Current,FO-R-1
+SYN-0289,Rowmari Branch,Rowmari,Kurigram,Jute,110000,33500,2910,2026-06-30,Current,FO-R-1
+SYN-0290,Rowmari Branch,Rowmari,Kurigram,Aman rice,75000,24400,1500,2026-06-23,Overdue_1_30,FO-R-2
+SYN-0291,Rowmari Branch,Rowmari,Kurigram,Aman rice,75000,56000,2250,2026-07-01,Current,FO-R-2
+SYN-0292,Rowmari Branch,Rowmari,Kurigram,Aman rice,70000,34000,2080,2026-07-01,Overdue_1_30,FO-R-2
+SYN-0293,Rowmari Branch,Rowmari,Kurigram,Jute,70000,49100,2000,2026-07-08,Current,FO-R-2
+SYN-0294,Rowmari Branch,Rowmari,Kurigram,Jute,60000,53700,1580,2026-06-20,Current,FO-R-1
+SYN-0295,Rowmari Branch,Rowmari,Kurigram,Jute,75000,26500,2140,2026-06-20,Overdue_30+,FO-R-2
+SYN-0296,Rowmari Branch,Rowmari,Kurigram,Jute,60000,28900,1770,2026-06-30,Current,FO-R-1
+SYN-0297,Rowmari Branch,Rowmari,Kurigram,Jute,65000,56400,1930,2026-07-08,Current,FO-R-1
+SYN-0298,Rowmari Branch,Rowmari,Kurigram,Aman rice,85000,45000,1870,2026-06-30,Current,FO-R-2
+SYN-0299,Rowmari Branch,Rowmari,Kurigram,Aman rice,90000,28100,2220,2026-07-01,Current,FO-R-2
+SYN-0300,Rowmari Branch,Rowmari,Kurigram,Vegetables,55000,36500,1310,2026-06-29,Current,FO-R-1
